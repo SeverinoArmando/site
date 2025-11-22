@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoryAds - AI Ad Generator</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🚀 StoryAds</div>
+            <h1>Generate Viral Ad Scripts & Videos in Seconds</h1>
+            <p>Enter your product details and let our AI do the magic.</p>
+        </header>
+
+        <main>
+            <form id="generateForm">
+                <div class="input-group">
+                    <label for="product_name">Product Name</label>
+                    <input type="text" id="product_name" name="product_name" placeholder="e.g. SuperBrew Coffee" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="product_desc">Product Description</label>
+                    <textarea id="product_desc" name="product_desc" placeholder="Describe your product... e.g. An organic coffee that wakes you up instantly without jitters." rows="4" required></textarea>
+                </div>
+
+                <button type="submit" id="generateBtn">
+                    <span id="btnText">✨ Generate Ads</span>
+                    <span id="loader" class="hidden"></span>
+                </button>
+            </form>
+
+            <div id="results" class="hidden">
+                <div class="result-section">
+                    <h2>📚 3 Funny Stories</h2>
+                    <div id="stories-container" class="cards"></div>
+                </div>
+
+                <div class="result-section">
+                    <h2>✍️ 2 Short Copies</h2>
+                    <div id="copies-container" class="cards"></div>
+                </div>
+
+                <div class="result-section">
+                    <h2>🎥 Ready-to-use Video</h2>
+                    <div id="video-container" class="video-wrapper">
+                        <!-- Video player will be inserted here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 StoryAds SaaS. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
